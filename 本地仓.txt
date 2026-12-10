@@ -1,4 +1,6 @@
-{ "urls": [{ "url": "clan://localhost/tvboxqq/饭太硬/api.json", "name": "饭太硬" },
+﻿{ "urls": [{ "url": "clan://localhost/tvboxqq/饭太硬/api.json", "name": "饭太硬" },
+
+{ "url": "clan://localhost/tvboxqq/初忆12/api.json", "name": "初忆" },
 
 { "url": "clan://localhost/tvboxqq/小米/api.json", "name": "小米" },
 
