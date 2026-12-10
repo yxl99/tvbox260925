@@ -3,6 +3,8 @@
 
 { "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/二月红/api.json", "name": "二月红" },
 
+{ "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/初忆12/api.json", "name": "初忆" },
+
 { "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/柒豪/api.json", "name": "柒豪" },
 
 { "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/饭太硬/api.json", "name": "饭太硬" },
