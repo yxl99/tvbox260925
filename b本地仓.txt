@@ -19,7 +19,7 @@
 
 { "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/集多/api.json", "name": "集多" },
 
-{ "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒/api.json", "name": "潇洒" },
+{ "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒/api.json", "name": "潇洒慎用" },
 
 { "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/讴歌/api.json", "name": "讴歌" },
 
