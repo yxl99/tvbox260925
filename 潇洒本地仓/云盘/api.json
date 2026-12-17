@@ -219,8 +219,8 @@
             "changeable": 1,
             "ext": {
                 "site":[
-                    "http://oo.sduc.site",
-                    "http://sd.sduc.site"
+                    "http://sd.sduc.live",
+                    "http://go.sduc.store"
                 ]
             },
             "timeout": 60
@@ -361,6 +361,24 @@
                 "site":[
                     "https://www.hdmoli.me",
                     "https://www.hdmoli.org"
+                ]
+            },
+            "timeout": 60
+        },
+        {
+            "key": "泡沫",
+            "name": "泡沫 • 4K",
+            "type": 3,
+            "api": "csp_Pomo",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {
+                "site":[
+                    "https://pomo.mom",
+                    "https://pomo4k.mom",
+                    "https://www.omo1.cc",
+                    "https://www.omo2.cc",
+                    "https://www.omo3.cc"
                 ]
             },
             "timeout": 60

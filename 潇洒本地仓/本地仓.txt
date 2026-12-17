@@ -1,27 +1,27 @@
-﻿{
+{
     "urls": [
         {
-            "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒本地仓/影视/api.json",
+            "url": "clan://localhost/TVBoxOSC/本地仓/影视/api.json",
             "name": "影视"
         },
         {
-            "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒本地仓/动漫/api.json",
+            "url": "clan://localhost/TVBoxOSC/本地仓/动漫/api.json",
             "name": "动漫"
         },
         {
-            "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒本地仓/文艺/api.json",
+            "url": "clan://localhost/TVBoxOSC/本地仓/文艺/api.json",
             "name": "文艺"
         },
         {
-            "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒本地仓/教育/api.json",
+            "url": "clan://localhost/TVBoxOSC/本地仓/教育/api.json",
             "name": "教育"
         },
         {
-            "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒本地仓/磁力/api.json",
+            "url": "clan://localhost/TVBoxOSC/本地仓/磁力/api.json",
             "name": "磁力"
         },
         {
-            "url": "https://gh-proxy.com/https://github.com/yxl99/tvbox260925/blob/master/潇洒本地仓/云盘/api.json",
+            "url": "clan://localhost/TVBoxOSC/本地仓/云盘/api.json",
             "name": "云盘"
         }
     ]
