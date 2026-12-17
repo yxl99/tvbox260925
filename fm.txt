@@ -8,18 +8,18 @@
 
 { "url": "file://tvboxqq/摸鱼儿/api.json", "name": "摸鱼儿[本地]" },
 
-{ "url": "file://tvboxqq/集多/api.json", "name": "集多[本地]" },
-
 { "url": "file://tvboxqq/潇洒/api.json", "name": "潇洒[本地]" },
 
-{ "url": "file://tvboxqq/欧歌/api.json", "name": "欧歌[本地]" },
+{ "url": "file://tvboxqq/嗷呜/api.json", "name": "嗷呜[本地]" },
 
 { "url": "file://tvboxqq/小虎斑/api.json", "name": "小虎斑[本地]" },
+
+{ "url": "file://tvboxqq/菜妮丝/api.json", "name": "菜妮丝[本地]" },
+
+{ "url": "file://tvboxqq/二月红/api.json", "name": "二月红[本地]" },
 
 { "url": "file://tvboxqq/南风/api.json", "name": "南风[本地]" },
 
 { "url": "file://tvboxqq/少儿频道/api.json", "name": "少儿频道[本地]" },
-
-{ "url": "file://tvboxqq/X4菠菜园/api.json", "name": "X4菠菜园[本地]" },
 
 { "url": "file://tvboxqq/戏曲音乐/api.json", "name": "戏曲音乐[本地]" }]}
