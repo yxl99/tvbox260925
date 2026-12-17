@@ -41,5 +41,7 @@
 
 { "url": "https://gh-proxy.org/https://github.com/yxl99/tvbox260925/blob/master/py源/py.json", "name": "py源" },
 
+{ "url": "https://gh-proxy.org/https://github.com/yxl99/tvbox260925/blob/master/真心202603/FongMi.json", "name": "真心（别用）" },
+
 { "url": "https://gh-proxy.org/https://github.com/yxl99/tvbox260925/blob/master/戏曲音乐/api.json", "name": "戏曲音乐" }]}
 
